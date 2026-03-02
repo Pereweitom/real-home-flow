@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+[data-rk] {
+  --rk-colors-accentColor: #6366f1;
+}
